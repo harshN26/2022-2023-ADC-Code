@@ -1,0 +1,13 @@
+# PyCharm / IntelliJ settings
+.idea/
+*.iml
+*.iws
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
